@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-green: #00ff41;
+  --color-cyber-dark: #0a0e12;
+  --color-cyber-darker: #060909;
+  --color-cyber-card: #111820;
+  --color-cyber-border: #1a2332;
+  --color-cyber-red: #ff3333;
+  --color-cyber-yellow: #ffaa00;
+  --color-cyber-blue: #00aaff;
+  --color-cyber-purple: #aa00ff;
+}
+
+body {
+  background-color: #060909;
+  color: #e0e0e0;
+  font-family: 'Courier New', monospace;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 5px rgba(0, 255, 65, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(0, 255, 65, 0.6); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.terminal-cursor {
+  animation: blink 1s step-end infinite;
+}
+
+.glass-card {
+  background: rgba(17, 24, 32, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(26, 35, 50, 0.8);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #00ff41, #00aaff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.risk-critical {
+  border-left: 4px solid #ff3333;
+}
+
+.risk-high {
+  border-left: 4px solid #ff6600;
+}
+
+.risk-medium {
+  border-left: 4px solid #ffaa00;
+}
+
+.risk-low {
+  border-left: 4px solid #00aaff;
+}
+
+.risk-info {
+  border-left: 4px solid #666666;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a2332;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff41;
+}
